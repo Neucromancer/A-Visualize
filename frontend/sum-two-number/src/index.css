@@ -1,13 +1,177 @@
+:root,
+[data-theme='light'] {
+  --lab-bg: #F6F4EE;
+  --lab-surface: #FCFBF8;
+  --lab-surfaceSubtle: #F1EDE4;
+  --lab-surfaceMuted: #E7E1D4;
+  --lab-rowHover: #F8F6F0;
+  --lab-border: #D8D1C3;
+  --lab-borderStrong: #A9A08E;
+  --lab-gridLine: #E3DDD0;
+  --lab-ink: #1C1B18;
+  --lab-inkHover: #2E2C27;
+  --lab-inkMuted: #524E46;
+  --lab-inkSubtle: #6F6A60;
+
+  --lab-accent: #0F6B75;
+  --lab-accentDark: #0A4E56;
+  --lab-accentHover: #0A4E56;
+  --lab-accentSoft: #E8F3F4;
+  --lab-accentSoftBorder: #9ECAD0;
+
+  --lab-forward: #0F6B75;
+  --lab-forwardOpen: #D2EAEB;
+  --lab-forwardBorder: #0A4E56;
+  --lab-forwardOpenBorder: #84C4CA;
+
+  --lab-backward: #B83B32;
+  --lab-backwardOpen: #F6D7D4;
+  --lab-backwardBorder: #8D2821;
+  --lab-backwardOpenBorder: #E2A19B;
+
+  --lab-overlap: #B45309;
+  --lab-overlapOpen: #FDE68A;
+  --lab-overlapBorder: #92400E;
+  --lab-overlapOpenBorder: #F59E0B;
+
+  --lab-wall: #1C1B18;
+  --lab-wallBorder: #11100E;
+  --lab-wall-hatch-a: #1C1B18;
+  --lab-wall-hatch-b: #2E2C27;
+
+  --lab-start: #1E7A4C;
+  --lab-startBorder: #145635;
+  --lab-goal: #9F2B24;
+  --lab-goalBorder: #741B16;
+  --lab-meeting: #B45309;
+  --lab-meetingBorder: #78350F;
+
+  --lab-pathFill: #EAB308;
+  --lab-pathBorder: #A16207;
+  --lab-pathStroke: #1C1B18;
+  --lab-pathText: #1C1B18;
+
+  --lab-nextTopBorder: #0F6B75;
+  --lab-pushBg: #D2EAEB;
+  --lab-pushText: #0A4E56;
+  --lab-relaxBg: #FEF3C7;
+  --lab-relaxText: #92400E;
+  --lab-skipBg: #EFECE4;
+  --lab-skipText: #524E46;
+  --lab-warnBg: #FEF3C7;
+  --lab-warnText: #92400E;
+
+  --lab-successBg: #E6F4EC;
+  --lab-successText: #145635;
+  --lab-successBorder: #A7D7BA;
+
+  --lab-scroll-thumb: #CFC7B6;
+  --lab-scroll-thumb-hover: #A9A08E;
+}
+
+[data-theme='dark'] {
+  --lab-bg: #111417;
+  --lab-surface: #181C20;
+  --lab-surfaceSubtle: #20262C;
+  --lab-surfaceMuted: #2A3138;
+  --lab-rowHover: #22282F;
+  --lab-border: #313942;
+  --lab-borderStrong: #4A5563;
+  --lab-gridLine: #262D35;
+  --lab-ink: #EDEAE2;
+  --lab-inkHover: #D8D3C8;
+  --lab-inkMuted: #B5B0A4;
+  --lab-inkSubtle: #8E8A80;
+
+  --lab-accent: #188894;
+  --lab-accentDark: #63CCD6;
+  --lab-accentHover: #126A74;
+  --lab-accentSoft: #153237;
+  --lab-accentSoftBorder: #28666E;
+
+  --lab-forward: #1B8A96;
+  --lab-forwardOpen: #153D43;
+  --lab-forwardBorder: #7ED8E0;
+  --lab-forwardOpenBorder: #2B747E;
+
+  --lab-backward: #D45248;
+  --lab-backwardOpen: #47211F;
+  --lab-backwardBorder: #F2A49E;
+  --lab-backwardOpenBorder: #8E3E38;
+
+  --lab-overlap: #D97706;
+  --lab-overlapOpen: #4A3310;
+  --lab-overlapBorder: #FCD34D;
+  --lab-overlapOpenBorder: #B45309;
+
+  --lab-wall: #3B434D;
+  --lab-wallBorder: #525C68;
+  --lab-wall-hatch-a: #3B434D;
+  --lab-wall-hatch-b: #2B323B;
+
+  --lab-start: #229A5E;
+  --lab-startBorder: #176E42;
+  --lab-goal: #C83E35;
+  --lab-goalBorder: #8F2720;
+  --lab-meeting: #D97706;
+  --lab-meetingBorder: #92400E;
+
+  --lab-pathFill: #FACC15;
+  --lab-pathBorder: #CA8A04;
+  --lab-pathStroke: #111417;
+  --lab-pathText: #111417;
+
+  --lab-nextTopBorder: #5CC4CE;
+  --lab-pushBg: #153D43;
+  --lab-pushText: #84DCE4;
+  --lab-relaxBg: #45300F;
+  --lab-relaxText: #FCD34D;
+  --lab-skipBg: #262C33;
+  --lab-skipText: #B5B0A4;
+  --lab-warnBg: #422E0F;
+  --lab-warnText: #FCD34D;
+
+  --lab-successBg: #163325;
+  --lab-successText: #7CE0A8;
+  --lab-successBorder: #2A6947;
+
+  --lab-scroll-thumb: #3C454F;
+  --lab-scroll-thumb-hover: #566270;
+}
+
+* {
+  box-sizing: border-box;
+}
+
 body {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
+  background-color: var(--lab-bg, #F6F4EE);
+  color: var(--lab-ink, #1C1B18);
+  font-family: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
 code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+  font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+/* Subtle archival scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--lab-scroll-thumb, #CFC7B6);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--lab-scroll-thumb-hover, #A9A08E);
 }

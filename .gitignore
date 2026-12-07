@@ -25,6 +25,7 @@ yarn-error.log*
 /.idea/
 /.ssh/
 *.bat
+!start-app.bat
 
 
 
@@ -41,3 +42,19 @@ HELP.md
 ./backend/project1/.idea/modules.xml
 ./frontend/sum-two-number/node_modules/*
 .VSCodeCounter
+
+# AI Workspace
+.agents/
+.agent/
+.gemini/
+.antigravity/
+.claude/
+.cursor/
+.windsurf/
+.copilot/
+.github/modernize/
+AGENTS.md
+CLAUDE.md
+PROJECT_PROGRESS.md
+.cursorrules
+.windsurfrules
